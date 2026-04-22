@@ -1,6 +1,7 @@
 import { Layout, NotFoundScreen } from "@evevault/shared/components";
 import { useDocumentTitle } from "@evevault/shared/router";
 import { createRootRoute, Outlet } from "@tanstack/react-router";
+import { PwaInstallBanner } from "../features/pwa/PwaInstallBanner";
 import { RouteErrorBoundary } from "../lib/router/errorBoundary";
 import { RouteContextProvider } from "../lib/router/routeContext";
 import { TenantUrlSync } from "../lib/tenantUrlSync";
@@ -20,6 +21,7 @@ function RootComponent() {
       <Layout>
         <Outlet />
       </Layout>
+      <PwaInstallBanner />
     </RouteContextProvider>
   );
 }
